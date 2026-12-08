@@ -91,7 +91,7 @@ Whether you're fixing a typo, improving documentation, or adding a new feature, 
 
 ### Approval of the latest commit
 
-The `github-security/external-pr-head-approved` check verifies approval of the latest commit on pull requests from outside contributors. Only some repositories require this check to merge. In other repositories, it does not block merging.
+The **External PR approval** (or `github-security/external-pr-head-approved` on older results) check verifies approval of the latest commit on pull requests from outside contributors. Only some repositories require this check to merge. In other repositories, it does not block merging.
 
 Ask someone who belongs to the `block` GitHub organization and has write access to the repository to approve your latest commit. You cannot approve your own pull request. If you push another commit, ask for a new approval.
 
