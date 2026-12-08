@@ -89,13 +89,13 @@ Whether you're fixing a typo, improving documentation, or adding a new feature, 
    * Fix any failing tests or lint issues  
    * Update your PR if needed
 
-### Staff approval of the latest commit
+### Approval of the latest commit
 
-In repositories that require it, a pull request from a contributor outside Block can merge only after a Block maintainer approves its latest commit. The `github-security/external-pr-head-approved` status check enforces this:
+The `github-security/external-pr-head-approved` check requires approval of the latest commit on pull requests from outside contributors. Where this check is required, you need that approval before merging.
 
-* The check fails with "Needs 1 staff approval(s) on this commit" until someone approves the pull request at its current commit. The approver must be a member of the `block` GitHub organization, have write access to the repository, and not be the pull request's author.
-* Pushing a new commit resets the check, even if an earlier commit was approved. Ask a maintainer to review the latest commit.
-* You don't need to change your code for this check. It passes once the latest commit is approved.
+Ask someone who belongs to the `block` GitHub organization and has write access to the repository to approve your latest commit. You cannot approve your own pull request. If you push another commit, ask for a new approval.
+
+Organization members opening pull requests from branches in the same repository are exempt from this check. Pull requests from forks still need approval.
 
 ## **Getting Help**
 
